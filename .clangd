@@ -1,0 +1,2 @@
+CompileFlags:
+  Add: [-I../inc, -std=c++23]
